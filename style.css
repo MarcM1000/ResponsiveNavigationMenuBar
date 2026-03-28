@@ -1,0 +1,110 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins',sans-serif;
+}
+
+body{
+  background: #ecf0f3;
+}
+
+.side_bar{
+  position: fixed;
+  height: 100%;
+  width: 250px;
+  background: #ecf0f3;
+  box-shadow: -3px -3px 7px #ffffff,
+               3px 3px 5px #ceced1;
+  left: -250px;
+  transition: all 0.3s ease;
+}
+
+.side_bar .title{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px;
+}
+
+.side_bar .logo{
+  font-size: 25px;
+  font-weight: 600;
+  color: #31344b;
+}
+
+.side_bar ul{
+  list-style: none;
+  padding: 0 20px;
+}
+
+.side_bar ul li{
+  margin: 15px 0;
+}
+
+.side_bar ul li a{
+  text-decoration: none;
+  font-size: 18px;
+  color: #31344b;
+  display: block;
+  padding: 10px;
+  border-radius: 10px;
+  box-shadow: -3px -3px 7px #ffffff,
+               3px 3px 5px #ceced1;
+  transition: 0.3s;
+}
+
+.side_bar ul li a:hover{
+  box-shadow: inset -3px -3px 7px #ffffff,
+              inset 3px 3px 5px #ceced1;
+}
+
+.side_bar ul li a i{
+  margin-right: 10px;
+}
+
+.media_icons{
+  position: absolute;
+  bottom: 20px;
+  width: 100%;
+  text-align: center;
+}
+
+.media_icons a{
+  margin: 0 5px;
+  color: #31344b;
+  font-size: 18px;
+}
+
+.btn{
+  position: absolute;
+  top: 15px;
+  left: 15px;
+  height: 45px;
+  width: 45px;
+  background: #ecf0f3;
+  box-shadow: -3px -3px 7px #ffffff,
+               3px 3px 5px #ceced1;
+  border-radius: 50%;
+  text-align: center;
+  line-height: 45px;
+  cursor: pointer;
+  color: #31344b;
+  font-size: 20px;
+}
+
+.btn.cancel{
+  position: static;
+}
+
+#check{
+  display: none;
+}
+
+#check:checked ~ .side_bar{
+  left: 0;
+}
+
+#check:checked ~ .btn.bars{
+  opacity: 0;
+}
